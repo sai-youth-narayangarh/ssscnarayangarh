@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8' ?><!--
+Created by Alight Motion (http://alightmotion.com)
+Exported: 2022-10-05 05:24 PM
+4.1.0 (0588)
+6b26a42 (22 Apr 2022 7:05:28 am)
+-->
+<scene title="Daily quote " width="1440" height="1080" exportWidth="1440" exportHeight="1080" precompose="dynamicResolution" bgcolor="#ff000000" totalTime="1032" fps="30" modifiedTime="1664969963985" amver="588" ffver="105" am="com.alightcreative.motion/4.1.0" amplatform="android" retime="freeze" retimeAdaptFPS="false">
+  <media uri="content://media/external/images/media/459501" filename="71969802-wedding-floral-pale-wallpaper-pattern-design-background.webp" title="71969802-wedding-floral-pale-wallpaper-pattern-design-background.webp" type="image/webp" size="47348" orientation="0" infoUpdated="1664969960071" width="1300" height="1296" />
+  <media uri="content://media/external/images/media/446345" filename="black-abstract-texture-background.jpg" title="black-abstract-texture-background.jpg" type="image/jpeg" size="9283970" orientation="0" infoUpdated="1664969960071" width="3000" height="3000" />
+  <media uri="content://media/external/images/media/456123" filename="sssct-logo-mini- transparent.png" title="sssct-logo-mini- transparent.png" type="image/png" size="559240" orientation="0" infoUpdated="1664969960071" width="1773" height="1717" />
+  <media uri="content://media/external/images/media/454507" filename="312905-P8IMVG-287.jpg" title="312905-P8IMVG-287.jpg" type="image/jpeg" size="449557" orientation="0" infoUpdated="1664969960071" width="2000" height="2000" />
+  <media uri="content://media/external/images/media/445201" filename="imagefile_10__SPLIT__1609740372351.jpeg" title="imagefile_10__SPLIT__1609740372351.jpeg" type="image/jpeg" size="242358" orientation="0" infoUpdated="1664969960071" width="393" height="500" />
+  <media uri="content://media/external/images/media/445416" filename="imagefile_3__SPLIT__1609392126707.jpeg" title="imagefile_3__SPLIT__1609392126707.jpeg" type="image/jpeg" size="88452" orientation="0" infoUpdated="1664969960071" width="960" height="602" />
+  <media uri="content://media/external/images/media/445494" filename="imagefile_5__SPLIT__1607939581465.jpeg" title="imagefile_5__SPLIT__1607939581465.jpeg" type="image/jpeg" size="212992" orientation="0" infoUpdated="1664969960071" width="600" height="372" />
+  <media uri="content://media/external/images/media/445370" filename="imagefile_2__SPLIT__1607939581457.jpeg" title="imagefile_2__SPLIT__1607939581457.jpeg" type="image/jpeg" size="128649" orientation="0" infoUpdated="1664969960071" width="360" height="464" />
+  <media uri="content://media/external/images/media/445604" filename="imagefile_8__SPLIT__1609392126720.jpeg" title="imagefile_8__SPLIT__1609392126720.jpeg" type="image/jpeg" size="79146" orientation="0" infoUpdated="1664969960071" width="534" height="720" />
+  <shape id="470706" label="Rectangle 1" startTime="0" endTime="1032" fillType="color" s=".rect">
+    <transform>
+      <location value="720.000000,540.000000,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ffeaeeed" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="470712" label="71969802-wedding-floral-pale-wallpaper-pattern-design-background.webp" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/459501" s=".rect">
+    <transform>
+      <location value="1046.021118,729.865479,0.000000" />
+      <scale value="0.722068,0.722068" />
+      <opacity value="0.306641" />
+    </transform>
+    <property name="size" type="vec2" value="541.500000,540.000000" />
+  </shape>
+  <shape id="470796" label="Rectangle 3" startTime="0" endTime="1032" fillType="color" s=".rect">
+    <transform lockAspectRatio="false">
+      <location value="1077.398682,313.655518,0.000000" />
+      <scale value="4.569999,1.000000" />
+    </transform>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="470740" label="Rectangle 2" startTime="0" endTime="1032" fillType="color" s=".rect">
+    <transform>
+      <location value="1135.402466,-324.101501,0.000000" />
+      <scale value="7.200000,7.200000" />
+    </transform>
+    <fillColor value="#ff8f541c" />
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <embedScene id="470806" label="Group 2" startTime="0" endTime="1032" fillType="intrinsic" blending="multiply" outTime="1032">
+    <transform>
+      <location value="927.952820,17.987305,0.000000" />
+      <pivot value="207.952820,-342.012695" />
+      <opacity value="0.546875" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1855" height="2124" exportWidth="1855" exportHeight="2124" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1032" fps="30" modifiedTime="0" amver="588" ffver="105" am="com.alightcreative.motion/4.1.0" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="470804" label="71969802-wedding-floral-pale-wallpaper-pattern-design-background.webp" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/459501" s=".rect">
+        <transform>
+          <location value="1046.021118,1060.767212,0.000000" />
+          <scale value="0.758079,0.758079" />
+        </transform>
+        <property name="size" type="vec2" value="541.500000,540.000000" />
+      </shape>
+      <shape id="470805" label="Rectangle 2 Copy" startTime="0" endTime="1032" fillType="color" blending="mask" s=".rect">
+        <transform>
+          <location value="1135.905640,720.000000,0.000000" />
+          <scale value="7.200000,7.200000" />
+        </transform>
+        <fillColor value="#ff8f541c" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <text id="470802" label="æ;a}nfO{ k|]d u/.&#10;;a}sf] ;]jf u/.Æ Copy" startTime="0" endTime="1032" fillType="color" size="18.000000" font="imported?name=Aakriti-Regular.ttf" wrapWidth="512" align="center">
+    <transform>
+      <location value="1189.004272,954.723145,0.000000" />
+      <scale value="0.854519,0.854519" />
+    </transform>
+    <fillColor value="#ff8f541c" />
+    <effect id="com.alightcreative.effects.textspacing" locallyApplied="true">
+      <property name="letterspacing" type="float" value="0.000000" />
+      <property name="linespacing" type="float" value="1.223000" />
+    </effect>
+    <content>– eujfg &gt;L ;To ;fO{ afaf</content>
+  </text>
+  <embedScene id="470726" label="Swami Photo " startTime="0" endTime="1032" fillType="intrinsic" outTime="1032">
+    <transform>
+      <location value="715.771851,538.000610,0.000000" />
+      <pivot value="-392.602539,-0.499512" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.satvib" locallyApplied="true">
+      <property name="saturation" type="float" value="-0.220000" />
+      <property name="vib" type="float" value="1.000000" />
+    </effect>
+    <scene title="" width="1440" height="1084" exportWidth="1440" exportHeight="1084" precompose="dynamicResolution" bgcolor="#00000000" totalTime="1032" fps="30" modifiedTime="0" amver="588" ffver="105" am="com.alightcreative.motion/4.1.0" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="471345" label="imagefile_10__SPLIT__1609740372351.jpeg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/445201" s=".rect">
+        <transform>
+          <location value="348.657532,541.999390,0.000000" />
+        </transform>
+        <property name="size" type="vec2" value="426.000000,542.000000" />
+      </shape>
+      <shape id="471347" label="imagefile_3__SPLIT__1609392126707.jpeg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/445416" s=".rect">
+        <transform>
+          <location value="42.173157,543.357422,0.000000" />
+          <scale value="1.264583,1.264583" />
+        </transform>
+        <property name="size" type="vec2" value="720.000000,451.500000" />
+      </shape>
+      <shape id="471349" label="imagefile_5__SPLIT__1607939581465.jpeg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/445494" s=".rect">
+        <transform>
+          <location value="276.259277,533.003479,0.000000" />
+          <scale value="1.235417,1.235417" />
+        </transform>
+        <property name="size" type="vec2" value="720.000000,446.000000" />
+      </shape>
+      <shape id="471351" label="imagefile_2__SPLIT__1607939581457.jpeg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/445370" s=".rect">
+        <transform>
+          <location value="275.085510,541.999451,0.000000" />
+        </transform>
+        <property name="size" type="vec2" value="420.500000,542.000000" />
+      </shape>
+      <shape id="471353" label="imagefile_8__SPLIT__1609392126720.jpeg" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/445604" s=".rect">
+        <transform>
+          <location value="355.685303,541.999390,0.000000" />
+          <scale value="1.028598,1.028598" />
+        </transform>
+        <property name="size" type="vec2" value="401.500000,542.000000" />
+      </shape>
+      <shape id="470725" label="Rectangle 1" startTime="0" endTime="1032" fillType="color" blending="mask" s=".rect">
+        <transform lockAspectRatio="false">
+          <location value="327.397461,541.999695,0.000000" />
+          <scale value="3.239996,5.419997" />
+        </transform>
+        <fillColor value="#ffc1986d" />
+        <property name="size" type="vec2" value="100.000000,100.000000" />
+      </shape>
+    </scene>
+  </embedScene>
+  <shape id="470792" label="Circle 1" startTime="0" endTime="1032" fillType="color" s=".circle">
+    <transform>
+      <location value="720.000000,1077.171997,0.000000" />
+      <scale value="1.760000,1.760000" />
+      <opacity value="0.599609" />
+    </transform>
+    <property name="size" type="vec2" value="100.000000,100.000000" />
+  </shape>
+  <shape id="470723" label="black-abstract-texture-background.jpg" startTime="0" endTime="1032" fillType="media" blending="soft-light" fillImage="content://media/external/images/media/446345" s=".rect">
+    <transform>
+      <location value="106.545319,540.000000,0.000000" />
+      <opacity value="0.501953" />
+    </transform>
+    <property name="size" type="vec2" value="540.000000,540.000000" />
+  </shape>
+  <text id="470768" label="æ;a}nfO{ k|]d u/.&#10;;a}sf] ;]jf u/.Æ Copy 3" startTime="0" endTime="1032" fillType="color" size="18.000000" font="imported?name=Aakriti-Regular.ttf" wrapWidth="512" align="center">
+    <transform>
+      <location value="1077.398682,164.511597,0.000000" />
+      <scale value="0.854519,0.854519" />
+    </transform>
+    <effect id="com.alightcreative.effects.textspacing" locallyApplied="true">
+      <property name="letterspacing" type="float" value="0.000000" />
+      <property name="linespacing" type="float" value="1.223000" />
+    </effect>
+    <content>ç &gt;L ;fO{ /fd</content>
+  </text>
+  <text id="470794" startTime="0" endTime="999" fillType="color" size="18.000000" font="imported?name=Product Sans Regular.ttf" wrapWidth="906" align="center">
+    <transform>
+      <location value="714.380676,1028.108398,0.000000" />
+      <scale value="0.253863,0.253863" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <effect id="com.alightcreative.effects.textspacing" locallyApplied="true">
+      <property name="letterspacing" type="float" value="0.190000" />
+      <property name="linespacing" type="float" value="1.000000" />
+    </effect>
+    <path-stroke direction="centered" join="round" end-size="1.500000">
+      <size value="0.500000" />
+    </path-stroke>
+    <content>SAI YOUTH NARAYANGARH</content>
+  </text>
+  <embedScene id="470795" label="Group 1" startTime="0" endTime="999" fillType="intrinsic" outTime="999">
+    <transform>
+      <location value="710.311584,116.048340,0.000000" />
+      <pivot value="19.215149,874.210938" />
+      <scale value="1.234655,1.234655" />
+    </transform>
+    <fillColor value="#ff000000" />
+    <scene title="" width="1080" height="1920" exportWidth="1080" exportHeight="1920" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2032" fps="30" modifiedTime="0" amver="588" ffver="105" am="com.alightcreative.motion/4.1.0" amplatform="android" retime="off" retimeAdaptFPS="false">
+      <shape id="465873" label="312905-P8IMVG-287.jpg" startTime="0" endTime="2032" fillType="media" fillImage="content://media/external/images/media/454507" s=".rect">
+        <transform lockAspectRatio="false">
+          <location value="547.282837,1814.696899,0.000000" />
+          <scale value="0.143518,0.041959" />
+        </transform>
+        <property name="size" type="vec2" value="540.000000,540.000000" />
+      </shape>
+      <embedScene id="6009" label="Group 1 Copy" startTime="0" endTime="2032" fillType="color" blending="mask">
+        <transform>
+          <location value="547.282837,1814.696899,0.000000" />
+          <scale value="0.205084,0.205084" />
+        </transform>
+        <fillColor value="#ff888888" />
+        <scene title="Group 1" width="1080" height="1350" exportWidth="1080" exportHeight="1350" precompose="dynamicResolution" bgcolor="#00000000" totalTime="2032" fps="30" modifiedTime="1640762212752" amver="588" ffver="105" am="com.alightcreative.motion/4.1.0" amplatform="android" type="element" retime="freeze" retimeAdaptFPS="false">
+          <shape id="153" label="Shape 1" startTime="0" endTime="2032" fillType="none">
+            <transform>
+              <location value="829.631958,691.126099,0.000000" />
+              <scale value="0.149633,0.149633" />
+            </transform>
+            <fillColor value="#ff9e42fe" />
+            <path-stroke direction="centered" cap="butt" join="miter" end-size="1.500000">
+              <color value="#ffffffff" />
+              <size value="15.000000" />
+            </path-stroke>
+            <path d="M -422.60938 -448.29053L -422.60938 456.8175L -3.5089874 83.4823L 416.59048 452.81934L 416.59048 -448.29053L -422.60938 -448.29053Z" />
+          </shape>
+          <shape id="154" label="Shape 1" startTime="0" endTime="2032" fillType="none">
+            <transform>
+              <location value="643.211914,686.339478,0.000000" />
+              <scale value="0.149633,0.149633" />
+            </transform>
+            <fillColor value="#ff9e42fe" />
+            <path-stroke direction="centered" join="round" end-size="1.500000">
+              <color value="#ffffffff" />
+              <size value="15.000000" />
+            </path-stroke>
+            <path d="M -468.0547 -392.83032L -147.37585 -53.99646L -5.5071564 452.81934L 447.0507 -384.3069L -468.0547 -392.83032L -147.37585 -53.99646L 447.0507 -384.3069L -468.0547 -392.83032" />
+          </shape>
+          <shape id="155" label="Shape 1" startTime="0" endTime="2032" fillType="none">
+            <transform>
+              <location value="472.342041,698.304810,0.000000" />
+              <scale value="0.153034,0.153034" />
+            </transform>
+            <fillColor value="#ff9e42fe" />
+            <path-stroke direction="centered" cap="butt" join="round" end-size="1.500000">
+              <color value="#ffffffff" />
+              <size value="15.500000" />
+            </path-stroke>
+            <path d="M 420.0757 328.88293L 365.49994 139.82727C 365.49994 139.82727, 476.9431 -210.19989, 277.1749 -368.32446C 77.40668 -526.44904, -142.52841 -510.21802, -297.7607 -339.84192C -452.993 -169.46582, -447.4778 83.39734, -259.30783 249.27527C -71.13785 415.1532, 223.73587 294.7505, 223.73587 294.7505L 420.0757 328.88293Z" />
+          </shape>
+          <shape id="156" label="Shape 2" startTime="0" endTime="2032" fillType="none">
+            <transform>
+              <location value="269.248779,691.549805,0.000000" />
+              <scale value="0.320048,0.320048" />
+            </transform>
+            <fillColor value="#ff7b3c75" />
+            <path-stroke direction="centered" join="round" end-size="1.500000">
+              <color value="#ffffffff" />
+              <size value="15.000000" />
+            </path-stroke>
+            <path d="M -270.0 -93.99575C -270.0 -168.5542, -209.55844 -228.99576, -135.0 -228.99576C -78.70665 -228.99576, -17.135292 -187.82576, 1.6226754 -134.44576C 20.808687 -185.6361, 77.11077 -228.99576, 135.0 -228.99576C 209.55846 -228.99576, 270.0 -168.5542, 270.0 -93.99575C 270.0 -31.331913, 179.02423 76.331924, -2.9273283 228.99576C -180.97578 76.331924, -270.0 -31.331913, -270.0 -93.99575Z" />
+          </shape>
+        </scene>
+      </embedScene>
+    </scene>
+  </embedScene>
+  <shape id="470791" label="sssct-logo-mini- transparent.png" startTime="0" endTime="1032" fillType="media" fillImage="content://media/external/images/media/456123" s=".rect">
+    <transform>
+      <location value="1077.398682,77.058960,0.000000" />
+      <scale value="0.085202,0.085202" />
+    </transform>
+    <property name="size" type="vec2" value="557.500000,540.000000" />
+  </shape>
+  <text id="470730" label="Quote here" startTime="0" endTime="1032" fillType="color" size="18.000000" font="imported?name=Aakriti-Regular.ttf" wrapWidth="632" align="center">
+    <transform>
+      <location value="1077.398682,671.838989,0.000000" />
+      <scale value="1.267997,1.267997" />
+    </transform>
+    <fillColor value="#ff4d456a" />
+    <effect id="com.alightcreative.effects.textspacing" locallyApplied="true">
+      <property name="letterspacing" type="float" value="0.000000" />
+      <property name="linespacing" type="float" value="1.223000" />
+    </effect>
+    <content>æ;a} dfgjdf O{Zj/bz{g
+gxf]pGh]n dfgjsf] ;]jf ul//x".Æ </content>
+  </text>
+  <text id="470767" label="Date here" startTime="0" endTime="1032" fillType="color" size="18.000000" font="imported?name=Aakriti-Regular.ttf" wrapWidth="512" align="center">
+    <transform>
+      <location value="1077.398682,241.280457,0.000000" />
+      <scale value="1.595703,1.595703" />
+    </transform>
+    <fillColor value="#fffae965" />
+    <path-stroke direction="centered" join="round" end-size="1.500000">
+      <color value="#fffae965" />
+      <size value="1.000000" />
+    </path-stroke>
+    <content>cS6f]a/ !%</content>
+  </text>
+</scene>
