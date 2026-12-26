@@ -8,6 +8,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="style.css">
+<meta name="description" content="Sai Youth Narayangarh – Sri Sathya Sai Seva Centre, Narayangarh. Notices, events and updates.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sai Youth Narayangarh">
+<meta property="og:title" content="Sai Youth Narayangarh">
+<meta property="og:description" content="Notices, events and updates from Sri Sathya Sai Seva Centre, Narayangarh. Love All, Serve All.">
+<meta property="og:url" content="https://ssscnarayangarh.org.np/">
+<meta property="og:image" content="https://ssscnarayangarh.org.np/assets/logo.png">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
 <div class="strip"><div class="track"><span>✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never </span><span>✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never ✿ Love All ✿ Serve All ✿ Help Ever ✿ Hurt Never </span></div></div>
@@ -57,7 +65,7 @@
   </article>
   <article class="event" style="--c:#ff6f91">
    <div class="eimg"><a href="ladies/event1.html"><img src="assets/ladies/events/Sewa-by-ladies.jpeg" alt="Event picture (assets/ladies/events/Sewa-by-ladies.jpeg)"></a><span class="edate">2082 Magh 5</span></div>
-   <div class="ebody"><span class="etag">Ladies wing</span><h3><a href="ladies/event1.html">Food and Clothing Sewa at Devghat Old Age Home</a></h3><p class="meta">📍 Devghat &nbsp;·&nbsp; </p><p>the ladies wing successfully completed a food grains and clothing sewa program at the old age home</p><a class="more" href="ladies/event1.html">Read more →</a></div>
+   <div class="ebody"><span class="etag">Ladies wing</span><h3><a href="ladies/event1.html">Food and Clothing Sewa at Devghat Old Age Home</a></h3><p class="meta">📍 Devghat</p><p>the ladies wing successfully completed a food grains and clothing sewa program at the old age home</p><a class="more" href="ladies/event1.html">Read more →</a></div>
   </article>
 </div></div></section>
 
@@ -118,118 +126,6 @@ function googleTranslateElementInit(){new google.translate.TranslateElement({pag
 })();
 </script>
 <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
-<script>
-/* NOTICE BOARD: reads the Google Sheet and shows each row as a notice card.
-   It tries 3 ways, so it keeps working in different browsers and when the page is opened from a folder. */
-(function(){
- var CSV="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1-jZ4WTlSJEfrj_EU5rm4zDNopBN7fNPKeM_VcvyKX9GfKtJeeWp9cOugEpUAIbBNxD68Cac6FZRe/pub?output=csv";
- var SHEET_ID="1bRrnVvZEuzMmvVEtieAi5uGduQe1L8Lkp2xHqlXcPgU"; /* from the sheet's address bar (…/spreadsheets/d/THIS-PART/edit) */
- var COLORS=["#2ec4b6","#ffd23f","#ff6f91","#a79bff","#ff9f1c"];
- var AD=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
- var BS=["Baisakh","Jestha","Ashar","Saun","Bhadau","Ashwin","Kartik","Mangsir","Poush","Magh","Falgun","Chaitra"];
- var SHOW=5, box=document.getElementById("nboard");
- if(!box)return;
-
- function parseCSV(t){ // handles quotes, commas and line breaks inside cells
-  t=String(t).replace(/^\ufeff/,"");
-  var rows=[],r=[],c="",q=false,i,ch;
-  for(i=0;i<t.length;i++){ch=t[i];
-   if(q){ if(ch=='"'){ if(t[i+1]=='"'){c+='"';i++;} else q=false; } else c+=ch; }
-   else if(ch=='"') q=true;
-   else if(ch==","){r.push(c);c="";}
-   else if(ch=="\n"||ch=="\r"){ if(ch=="\r"&&t[i+1]=="\n")i++; r.push(c);c="";rows.push(r);r=[]; }
-   else c+=ch; }
-  if(c!==""||r.length){r.push(c);rows.push(r);}
-  return rows;
- }
- function digits(s){return String(s||"").replace(/[०-९]/g,function(d){return "०१२३४५६७८९".indexOf(d);});}
- function date(s){var m=digits(s).match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);return m?{y:+m[1],m:+m[2],d:+m[3]}:null;}
-
- /* ---- 3 ways to get the sheet ---- */
- function fetchCSV(u){return fetch(u).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text();}).then(parseCSV);}
- function jsonp(url,ms){return new Promise(function(ok,no){
-  var cb="synNb"+Date.now(),s=document.createElement("script"),t;
-  function done(){clearTimeout(t);try{delete window[cb];}catch(e){window[cb]=undefined;}if(s.parentNode)s.parentNode.removeChild(s);}
-  window[cb]=function(d){done();ok(d);};
-  s.onerror=function(){done();no(new Error("script blocked"));};
-  t=setTimeout(function(){done();no(new Error("timeout"));},ms||9000);
-  s.src=url.replace("__CB__",cb);document.head.appendChild(s);});}
- function viaGviz(){
-  return jsonp("https://docs.google.com/spreadsheets/d/"+SHEET_ID+"/gviz/tq?headers=1&tqx=out:json;responseHandler:__CB__").then(function(d){
-   if(!d||!d.table)throw new Error("no table");
-   var rows=[d.table.cols.map(function(c){return c.label||"";})];
-   d.table.rows.forEach(function(r){rows.push(d.table.cols.map(function(c,i){var x=r.c&&r.c[i];if(!x)return "";
-    var v=x.v;if(typeof v==="string"){var m=v.match(/^Date\((\d+),(\d+),(\d+)/);if(m)return m[1]+"/"+(+m[2]+1)+"/"+m[3];}
-    return x.f!=null?x.f:(v==null?"":v);}));});
-   return rows;});
- }
- function getRows(){
-  return fetchCSV(CSV)
-   .catch(function(){return viaGviz();})
-   .catch(function(){return fetchCSV("https://api.allorigins.win/raw?url="+encodeURIComponent(CSV));});
- }
-
- function toNotices(rows){
-  var h=(rows[0]||[]).map(function(x){return String(x).toLowerCase();});
-  function col(k,def){var i=h.findIndex(function(x){return x.indexOf(k)>-1;});return i>-1?i:def;}
-  var iA=col("(ad)",0),iB=col("(bs)",1),iT=col("title",2),iC=col("content",3),out=[];
-  rows.slice(1).forEach(function(r,n){
-   var title=String(r[iT]||"").trim(),text=String(r[iC]||"").trim();
-   if(!title||!text)return; // skips empty or "updating" rows
-   var ad=null,bs=null;
-   [date(r[iA]),date(r[iB])].forEach(function(d){ if(!d)return; if(d.y>=2000&&d.y<2070)ad=d; else if(d.y>=2070)bs=d; }); // works even if the two date columns are swapped
-   out.push({title:title,text:text,ad:ad,bs:bs,n:n});
-  });
-  out.sort(function(a,b){var x=a.ad?Date.UTC(a.ad.y,a.ad.m-1,a.ad.d):0,y=b.ad?Date.UTC(b.ad.y,b.ad.m-1,b.ad.d):0;return (y-x)||(b.n-a.n);});
-  return out;
- }
- function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
- function linkify(p,text){ // turns web addresses into clickable links (safely)
-  var parts=text.split(/(https?:\/\/[^\s]+)/g);
-  parts.forEach(function(x,i){ if(i%2){var a=el("a",null,x);a.href=x;a.target="_blank";a.rel="noopener";p.appendChild(a);} else if(x) p.appendChild(document.createTextNode(x)); });
- }
- function card(n,i){
-  var a=el("article","notice-card");a.style.setProperty("--c",COLORS[i%COLORS.length]);
-  var d=el("div","nc-date");
-  if(n.ad){d.appendChild(el("b",null,String(n.ad.d)));d.appendChild(el("span",null,(AD[n.ad.m-1]||"")+" "+n.ad.y));
-   if(n.bs)d.appendChild(el("small",null,(BS[n.bs.m-1]||"")+" "+n.bs.d+", "+n.bs.y));}
-  else if(n.bs){d.appendChild(el("b",null,String(n.bs.d)));d.appendChild(el("span",null,BS[n.bs.m-1]||""));d.appendChild(el("small",null,String(n.bs.y)+" B.S."));}
-  else d.appendChild(el("b",null,"📌"));
-  var b=el("div","nc-body");
-  if(i===0)b.appendChild(el("span","etag","Latest"));
-  b.appendChild(el("h3",null,n.title));
-  var t=el("div","nc-text");t.lang="ne";
-  n.text.split(/\n{2,}/).forEach(function(par){var p=el("p");linkify(p,par.trim());t.appendChild(p);});
-  b.appendChild(t);
-  if(n.text.length>650){t.classList.add("clamp");
-   var btn=el("button","nc-toggle","Read full notice ▾");btn.type="button";
-   btn.addEventListener("click",function(){var o=t.classList.toggle("clamp");btn.textContent=o?"Read full notice ▾":"Show less ▴";});
-   b.appendChild(btn);}
-  a.appendChild(d);a.appendChild(b);return a;
- }
- function render(list){
-  box.textContent="";
-  if(!list.length){box.appendChild(el("p","nb-status","No notices right now. Please check again soon."));return;}
-  list.forEach(function(n,i){var c=card(n,i);if(i>=SHOW)c.hidden=true;box.appendChild(c);});
-  if(list.length>SHOW){var m=el("button","btn nb-more","Show older notices");m.type="button";
-   m.addEventListener("click",function(){box.querySelectorAll("article[hidden]").forEach(function(x){x.hidden=false;});m.remove();});
-   box.appendChild(m);}
- }
- function saved(){try{return JSON.parse(localStorage.getItem("syn_notices")||"null");}catch(e){return null;}}
- getRows().then(function(rows){
-   var list=toNotices(rows);
-   try{localStorage.setItem("syn_notices",JSON.stringify(list));}catch(e){}
-   render(list);
-  }).catch(function(err){
-   var old=saved();
-   if(old&&old.length){render(old);return;}
-   box.textContent="";
-   var p=el("p","nb-status","Notices could not be loaded right now. Please try again later.");
-   box.appendChild(p);
-   if(location.protocol==="file:"){var tip=el("small",null,"Tip: notices load when the site is opened from its web address.");tip.style.display="block";tip.style.marginTop="8px";tip.style.fontWeight="600";p.appendChild(tip);}
-   if(window.console)console.warn("Notice board:",err);
-  });
-})();
-</script>
+<script src="notices.js"></script>
 </body>
 </html>
